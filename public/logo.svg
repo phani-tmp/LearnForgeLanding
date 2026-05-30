@@ -1,0 +1,39 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LearnForge logo">
+  <defs>
+    <linearGradient id="lfDoc" x1="120" y1="70" x2="120" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7AA8FF"/>
+      <stop offset="1" stop-color="#3D78F5"/>
+    </linearGradient>
+    <linearGradient id="lfFilm" x1="300" y1="210" x2="470" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2D6BF6"/>
+      <stop offset="1" stop-color="#1648C8"/>
+    </linearGradient>
+    <linearGradient id="lfSwoosh" x1="250" y1="120" x2="330" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2F6CF6"/>
+      <stop offset="1" stop-color="#1C5BF0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Document body -->
+  <path d="M104 92c0-13.3 10.7-24 24-24h180l84 84v60c-46 6-86 34-108 74-18 33-22 74-12 112H128c-13.3 0-24-10.7-24-24V92Z" fill="#FFFFFF" stroke="url(#lfDoc)" stroke-width="20" stroke-linejoin="round"/>
+  <!-- Folded corner -->
+  <path d="M308 68l84 84h-60c-13.3 0-24-10.7-24-24V68Z" fill="#3D78F5"/>
+
+  <!-- Text lines -->
+  <rect x="150" y="158" width="150" height="20" rx="10" fill="#7AA8FF"/>
+  <rect x="150" y="206" width="180" height="20" rx="10" fill="#7AA8FF"/>
+  <rect x="150" y="254" width="120" height="20" rx="10" fill="#7AA8FF"/>
+
+  <!-- Swoosh connecting document to film -->
+  <path d="M330 150c14 70-30 110-86 150-44 31-70 64-74 116 60-86 150-92 196-150 26-33 30-78-36-116Z" fill="url(#lfSwoosh)"/>
+
+  <!-- Film / video block -->
+  <path d="M250 300c0-13.3 10.7-24 24-24h150c13.3 0 24 10.7 24 24v124c0 13.3-10.7 24-24 24H274c-13.3 0-24-10.7-24-24V300Z" fill="url(#lfFilm)"/>
+  <!-- Play triangle -->
+  <path d="M306 332l70 42-70 42v-84Z" fill="#FFFFFF"/>
+  <!-- Sprocket holes -->
+  <rect x="408" y="300" width="22" height="22" rx="5" fill="#FFFFFF"/>
+  <rect x="408" y="338" width="22" height="22" rx="5" fill="#FFFFFF"/>
+  <rect x="408" y="376" width="22" height="22" rx="5" fill="#FFFFFF"/>
+  <rect x="408" y="414" width="22" height="22" rx="5" fill="#FFFFFF"/>
+</svg>
