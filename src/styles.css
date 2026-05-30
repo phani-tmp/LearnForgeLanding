@@ -2326,16 +2326,34 @@ section { position: relative; }
 @media (max-width: 640px) {
   .nav-links { display: none; }
   .wrap { padding: 0 20px; }
+  /* Smaller logo + wordmark on mobile so the CTA fits without colliding */
+  .nav-inner { padding: 12px 18px; gap: 10px; }
+  .brand-mark-img { width: 42px; height: 42px; }
+  .brand-name { font-size: 25px; }
+  .nav-cta .btn { padding: 9px 14px; font-size: 13px; white-space: nowrap; }
   .hero { padding: 60px 0 40px; }
   .hero h1 { font-size: 48px; }
   .stats-grid, .usecases-grid, .personas-grid, .demos-grid { grid-template-columns: 1fr; }
   .compare-header, .compare-row {
-    grid-template-columns: 1fr 60px 60px;
-    padding: 14px 14px;
+    grid-template-columns: 1fr 64px 72px;
+    padding: 14px 12px;
     font-size: 13px;
+    gap: 6px;
+  }
+  /* Keep the "LearnForge" / "them" column headers from clipping */
+  .compare-header .col-them,
+  .compare-header .col-us {
+    font-size: 11px;
+    line-height: 1.2;
+    word-break: normal;
+    overflow-wrap: anywhere;
   }
   .compare-feature { font-size: 13px; }
   .compare-feature small { font-size: 10px; }
+  /* Stack the check icon above its label so nothing overlaps in narrow columns */
+  .compare-cell { flex-direction: column; gap: 4px; }
+  .compare-cell .cell-text { font-size: 11px; line-height: 1.2; }
+  .compare-row .col-us .cell-text { font-size: 11px; }
   .final-cta-inner { padding: 60px 24px; }
   .foot-grid { grid-template-columns: 1fr; }
   .foot-bottom { flex-direction: column; gap: 12px; }
